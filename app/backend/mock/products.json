@@ -1,0 +1,12 @@
+[
+  { "id": 1, "name": "Apple iPhone 14", "price": 799.99 },
+  { "id": 2, "name": "Samsung Galaxy S23", "price": 749.99 },
+  { "id": 3, "name": "Dell XPS 13 Laptop", "price": 999.99 },
+  { "id": 4, "name": "Apple MacBook Pro 14", "price": 1999.99 },
+  { "id": 5, "name": "Google Pixel 8", "price": 699.99 },
+  { "id": 6, "name": "Microsoft Surface Laptop 5", "price": 1299.99 },
+  { "id": 7, "name": "Lenovo ThinkPad X1 Carbon", "price": 1499.99 },
+  { "id": 8, "name": "HP Spectre x360", "price": 1199.99 },
+  { "id": 9, "name": "Asus ROG Phone 7", "price": 999.99 },
+  { "id": 10, "name": "Sony Xperia 1 V", "price": 1199.99 }
+]
